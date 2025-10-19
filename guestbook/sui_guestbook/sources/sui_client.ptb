@@ -1,0 +1,5 @@
+sui client ptb \
+--move-call 0xa7257fb0df24f10ff41b2ac73a85e9b998050356cc228068cd78450f5aa17b91::sui_guestbook::create_message '"test"' \
+--assign message \
+--move-call 0xa7257fb0df24f10ff41b2ac73a85e9b998050356cc228068cd78450f5aa17b91::sui_guestbook::post_message @0x7114225b452acb4fcc5974b826e86380dc695c6f47febf1e5c64e007a6c66fa8 message \
+--gas-budget 5000000
